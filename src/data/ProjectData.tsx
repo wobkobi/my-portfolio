@@ -11,7 +11,7 @@ export const projects: Project[] = [
       "Rolls completed service days into per-route summaries behind daily boards, rankings, and per-route and per-stop pages.\n" +
       "Counts cancellations separately and filters out ghost readings so a cancelled service cannot flatter a route.",
     links: "https://github.com/wobkobi/at-route-performance",
-    skills: ["TypeScript", "Next.js", "MongoDB", "Prisma", "Auckland Transport API", "Leaflet"],
+    skills: ["TypeScript", "Next.js", "MongoDB", "Leaflet", "Auckland Transport API (GTFS-RT)"],
   },
   {
     id: "2",
@@ -31,7 +31,16 @@ export const projects: Project[] = [
       "Thread-aware memory, emoji replacement, LaTeX-to-image conversion, and image/file inputs enhance chats.\n" +
       "Slash commands for controlling cooldown between messages, encrypted memory storage, and rotating logs make debugging easy.",
     links: "https://github.com/wobkobi/discord-chatgpt-bot",
-    skills: ["TypeScript", "Discord.js", "OpenAI API", "LaTeX Rendering", "Tenor API", "Giphy API"],
+    skills: [
+      "TypeScript",
+      "discord.js",
+      "OpenAI API",
+      "MathJax",
+      "sharp",
+      "Encrypted storage",
+      "Winston logging",
+      "Docker",
+    ],
   },
   {
     id: "4",

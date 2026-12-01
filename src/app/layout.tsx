@@ -31,7 +31,7 @@ export const metadata = {
   metadataBase: new URL("https://www.harrisonraynes.com"),
   title: "Harrison Raynes | IT Support & Infrastructure",
   description:
-    "Portfolio of Harrison Raynes — CCNA-certified IT support and infrastructure technician in Auckland, and owner of To the Point Tech, providing onsite and remote support to homes and small businesses across New Zealand.",
+    "Portfolio of Harrison Raynes — CCNA-certified IT support and infrastructure technician in Auckland, and owner of To the Point Tech, providing onsite and remote support to homes and small businesses across Auckland.",
   authors: { name: "Harrison Raynes", url: "https://www.harrisonraynes.com" },
   keywords: [
     "Harrison Raynes",
