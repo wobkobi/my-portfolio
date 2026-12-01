@@ -208,7 +208,7 @@ export const Projects: DataBox[] = [
     subtitle: "Ongoing Side Projects",
     summary: "2021 - current",
     details: [
-      "Built in my own time: VidGrab (a Firefox YouTube downloader), Pic Cabinet (a photo-sorting app), AT Route Performance, a wplace palette mapper, ChatGPT and reaction Discord bots, a Discord events-to-iCal bot, and a Google Maps midpoint finder.",
+      "Built in my own time: VidGrab (a Firefox YouTube downloader), Pic Cabinet (a photo-sorting app), AT Route Performance, ChatGPT and reaction Discord bots, a Discord events-to-iCal bot, and a Google Maps midpoint finder.",
       "The ones on this site are public, so the code and commit history are open to read.",
     ],
     link: [
@@ -293,8 +293,6 @@ export const skills: SkillGroup[] = [
       "Rust",
       "Tauri",
       "WebExtensions",
-      "NumPy",
-      "Pillow",
       "FFmpeg",
       "Java",
       "C",

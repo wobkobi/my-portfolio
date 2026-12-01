@@ -105,17 +105,6 @@ export const projects: Project[] = [
     skills: ["TypeScript", "discord.js", "Discord voice", "Speech-to-text", "Docker Compose"],
   },
   {
-    id: "9",
-    name: "wplace Palette Mapper",
-    description:
-      "Redraws any image using only the 63 colours wplace allows.\n" +
-      "Matches colours with CIEDE2000, so the closest colour is the one that looks closest to the eye.\n" +
-      "Dithers photos so they stay smooth, and keeps pixel art crisp.\n" +
-      "Processes whole folders in parallel.",
-    links: "https://github.com/wobkobi/wplace",
-    skills: ["Python", "NumPy", "Pillow", "Colour science", "Dithering", "pytest"],
-  },
-  {
     id: "4",
     name: "Triangle Location Dashboard",
     description:
