@@ -1,0 +1,12 @@
+.git
+.github
+.next
+node_modules
+.env*
+npm-debug.log*
+*.tsbuildinfo
+.eslintcache
+vscode
+Dockerfile
+compose.yaml
+README.md

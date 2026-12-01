@@ -1,0 +1,22 @@
+# For TrueNAS SCALE: Apps > Discover Apps > Install via YAML, then paste this in.
+# Fill in the two env values. Point a Cloudflare Tunnel public hostname at
+# http://<truenas-ip>:3080, so no inbound ports need opening on the router.
+services:
+  portfolio:
+    image: ghcr.io/wobkobi/my-portfolio:latest
+    restart: unless-stopped
+    ports:
+      - "3080:3000"
+    environment:
+      MY_EMAIL: "you@gmail.com"
+      MY_PASSWORD: "gmail-app-password"
+    read_only: true
+    tmpfs:
+      # Image optimiser cache; the rest of the filesystem stays read-only.
+      - /app/.next/cache:uid=1000,gid=1000
+    security_opt:
+      - no-new-privileges:true
+    deploy:
+      resources:
+        limits:
+          memory: 256M
