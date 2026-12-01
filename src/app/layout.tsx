@@ -1,16 +1,8 @@
 // src/app/layout.tsx
-/**
- * @description
- * Defines the root HTML layout for the Next.js application, including global
- * providers, navigation, footer, analytics, and performance insights. Applies
- * the Roboto font and a meta viewport for responsive scaling.
- */
 
 import Providers from "@/app/providers";
 import Footer from "@/components/Footer";
 import NavBar from "@/components/NavBar";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
 import type { Viewport } from "next";
 import { Roboto } from "next/font/google";
 import React, { JSX } from "react";
@@ -80,9 +72,8 @@ export const viewport: Viewport = {
 /**
  * RootLayout component.
  *
- * Wraps all pages with HTML structure, global providers, navigation bar,
- * footer, and integrates analytics and performance insights.
- * Includes a meta viewport tag for mobile responsiveness.
+ * Wraps all pages with HTML structure, global providers, navigation bar, and
+ * footer.
  * @param props - The page content to render.
  * @param props.children - The nested page elements.
  * @returns The root HTML layout.
@@ -101,8 +92,6 @@ function RootLayout({ children }: { children: React.ReactNode }): JSX.Element {
           <main className="relative z-10 flex grow flex-col">{children}</main>
           <Footer />
         </Providers>
-        <Analytics />
-        <SpeedInsights />
       </body>
     </html>
   );

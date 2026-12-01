@@ -21,11 +21,11 @@ const cspProd =
 
 const cspDev =
   "default-src 'self' blob: data:; " +
-  "script-src 'self' 'unsafe-eval' 'unsafe-inline' blob: https://va.vercel-scripts.com; " +
+  "script-src 'self' 'unsafe-eval' 'unsafe-inline' blob:; " +
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
   "img-src 'self' data: blob:; " +
   "font-src 'self' data: https://fonts.gstatic.com; " +
-  "connect-src 'self' ws: http://localhost:3000 http://127.0.0.1:3000 https://va.vercel-scripts.com; " +
+  "connect-src 'self' ws: http://localhost:3000 http://127.0.0.1:3000; " +
   "worker-src 'self' blob:; " +
   "object-src 'none'; " +
   "frame-ancestors 'none'; " +
@@ -37,6 +37,8 @@ const nextConfig: NextConfig = {
   // Drop the X-Powered-By: Next.js header so responses do not advertise the framework/version.
   poweredByHeader: false,
   typescript: { ignoreBuildErrors: false },
+  // Emit .next/standalone (server.js plus only the traced node_modules) for the Docker image.
+  output: "standalone",
 
   turbopack: {
     root: path.resolve(__dirname),
