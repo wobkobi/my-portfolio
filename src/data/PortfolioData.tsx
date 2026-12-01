@@ -208,8 +208,8 @@ export const Projects: DataBox[] = [
     subtitle: "Ongoing Side Projects",
     summary: "2021 - current",
     details: [
-      "Built in my own time: AT Route Performance, a ChatGPT-powered Discord bot, a Discord events-to-iCal bot, an emoji reaction bot, and a Google Maps midpoint finder.",
-      "All public, so the code and commit history are open to read.",
+      "Built in my own time: VidGrab (a Firefox YouTube downloader), Pic Cabinet (a photo-sorting app), AT Route Performance, a wplace palette mapper, ChatGPT and reaction Discord bots, a Discord events-to-iCal bot, and a Google Maps midpoint finder.",
+      "The ones on this site are public, so the code and commit history are open to read.",
     ],
     link: [
       {
@@ -289,6 +289,13 @@ export const skills: SkillGroup[] = [
       "Next.js",
       "Node.js",
       "Python",
+      "Go",
+      "Rust",
+      "Tauri",
+      "WebExtensions",
+      "NumPy",
+      "Pillow",
+      "FFmpeg",
       "Java",
       "C",
       "C#",
