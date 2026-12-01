@@ -1,7 +1,7 @@
 // src/data/AboutMeData.tsx
 // Long-form About page copy. Kept in sync with the CV in public/files.
 export const AboutMe = [
-  "My name is Harrison, and I’m an IT support and infrastructure technician based in Auckland. I hold a Bachelor of Computer and Information Science from AUT, majoring in Networks & Cybersecurity and Software Development, along with three CCNA certifications earned across three consecutive years and self-taught Linux server administration outside of work. Since October 2025 I’ve run my own support business, To the Point Tech, helping homes and small businesses across Auckland.",
+  "My name is Harrison, and I’m an IT support and infrastructure technician based in Auckland. I hold a Bachelor of Computer and Information Science from AUT, majoring in Networks & Cybersecurity and Software Development, along with three CCNA certifications and hands-on Linux server administration. Since September 2025 I’ve run my own support business, To the Point Tech, helping homes and small businesses across Auckland.",
 ];
 
 export const MyJourney = [
@@ -9,9 +9,9 @@ export const MyJourney = [
 ];
 
 export const SkillsAndProjects = [
-  "Day to day I handle device setup, fault isolation, Wi-Fi and network configuration, data recovery, and Microsoft 365, working across Windows, macOS, and Linux. Outside client work I administer a TrueNAS SCALE server with a 46 TB ZFS pool, running 19 containerised services and two virtual machines behind Cloudflare tunnels, with Tailscale for device-to-device access. That lab is where most of my Linux, storage, and networking experience comes from. I also script and build my own tools in TypeScript and Python, which is how I keep the lab and my client records running the way I want them to.",
+  "Day to day I handle device setup, troubleshooting, Wi-Fi and networking, data recovery, and Microsoft 365, working across Windows, macOS, and Linux. Outside client work I run a TrueNAS SCALE server with 45+ TB of ZFS storage, hosting 25+ containerised apps and two virtual machines for 20+ users. I’m the admin and support contact for everyone on it, and services are exposed through Cloudflare Tunnels with no inbound ports open, with Tailscale for remote admin. That server is where most of my Linux, storage, and networking experience comes from. I also build my own tools, including the website and booking system for To the Point Tech, with live Google Calendar availability and automated confirmations, reminders, and review requests.",
 ];
 
 export const FutureGoals = [
-  "I’m looking for a service desk, IT support, or junior infrastructure role where I can work with business systems and networks at a scale I can’t reach on my own, deepen my Active Directory and Microsoft 365 experience, and keep building on the CCNA foundation towards designing and maintaining resilient, secure networks.",
+  "I’m looking for a service desk, IT support, or junior infrastructure role where I can work with business systems and networks at a larger scale, deepen my Microsoft 365 experience, and keep building on the CCNA foundation towards designing and maintaining resilient, secure networks.",
 ];
