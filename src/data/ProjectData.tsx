@@ -76,20 +76,20 @@ export const projects: Project[] = [
   },
   {
     id: "3",
-    name: "ChatGPT Discord Bot",
+    name: "AI Discord Bot",
     description:
-      "Discord bot using the OpenAI API to generate replies with configurable personality, tailored to each user.\n" +
-      "Thread-aware memory, emoji replacement, LaTeX-to-image conversion, and image/file inputs enhance chats.\n" +
-      "Slash commands for controlling cooldown between messages, encrypted memory storage, and rotating logs make debugging easy.",
-    links: "https://github.com/wobkobi/discord-chatgpt-bot",
+      "Discord bot that runs on any AI provider (OpenAI, Claude, Gemini or a local model), chosen with one setting.\n" +
+      "Persona mode clones a real person's style from a bank of their messages, picking the closest examples for each reply.\n" +
+      "Encrypted per-user memory, LaTeX rendering, image inputs, server emotes and stickers, and owner slash commands.",
+    links: "https://github.com/wobkobi/discord-ai-bot",
     skills: [
       "TypeScript",
       "discord.js",
-      "OpenAI API",
+      "Vercel AI SDK",
+      "Embeddings",
+      "OpenAI fine-tuning",
+      "AES-256-GCM",
       "MathJax",
-      "sharp",
-      "Encrypted storage",
-      "Winston logging",
       "Docker",
     ],
   },
