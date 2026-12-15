@@ -68,10 +68,7 @@ export const projects: Project[] = [
       "Polls AT's GTFS-RT feed every couple of minutes and stores each stop arrival with its deviation.\n" +
       "Rolls completed service days into per-route summaries behind daily boards, rankings, and per-route and per-stop pages.\n" +
       "Counts cancellations separately and filters out ghost readings so a cancelled service cannot flatter a route.",
-    links: [
-      "https://github.com/wobkobi/at-route-performance",
-      "https://at-route-performance.vercel.app/",
-    ],
+    links: ["https://github.com/wobkobi/at-route-performance", "https://at.wobkobi.com/"],
     skills: ["TypeScript", "Next.js", "MongoDB", "Leaflet", "Auckland Transport API (GTFS-RT)"],
   },
   {
@@ -103,26 +100,5 @@ export const projects: Project[] = [
       "Listens in voice channels, transcribes speech locally, and plays a sound bite when it hears a trigger word.",
     links: "https://github.com/wobkobi/reactionBot",
     skills: ["TypeScript", "discord.js", "Discord voice", "Speech-to-text", "Docker Compose"],
-  },
-  {
-    id: "4",
-    name: "Triangle Location Dashboard",
-    description:
-      "Website to select addresses and candidate meeting places on Google Maps.\n" +
-      "Computes geographic midpoint and picks the most central option.\n" +
-      "Drag-and-drop lists and auto-fit map bounds for better UX.\n" +
-      "Ranks by real driving times via the Routes API, falling back to straight-line distance.",
-    links: ["https://github.com/wobkobi/project-triangle", "https://project-triangle.vercel.app/"],
-    skills: ["TypeScript", "Next.js", "Tailwind CSS", "Google Maps JavaScript API", "Places API"],
-  },
-  {
-    id: "2",
-    name: "Discord Events-to-iCal Bot",
-    description:
-      "Slash command exports upcoming Discord events to a universal .ics feed.\n" +
-      "Handles timezone conversion and auto-fills missing end times.\n" +
-      "Attaches the .ics file directly in Discord.",
-    links: "https://github.com/wobkobi/discord-event-to-ics",
-    skills: ["Python", "Pycord", "aiohttp", "iCalendar (ICS)"],
   },
 ];
