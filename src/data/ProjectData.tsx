@@ -68,10 +68,7 @@ export const projects: Project[] = [
       "Polls AT's GTFS-RT feed every couple of minutes and stores each stop arrival with its deviation.\n" +
       "Rolls completed service days into per-route summaries behind daily boards, rankings, and per-route and per-stop pages.\n" +
       "Counts cancellations separately and filters out ghost readings so a cancelled service cannot flatter a route.",
-    links: [
-      "https://github.com/wobkobi/at-route-performance",
-      "https://at-route-performance.vercel.app/",
-    ],
+    links: ["https://github.com/wobkobi/at-route-performance", "https://at.wobkobi.com/"],
     skills: ["TypeScript", "Next.js", "MongoDB", "Leaflet", "Auckland Transport API (GTFS-RT)"],
   },
   {

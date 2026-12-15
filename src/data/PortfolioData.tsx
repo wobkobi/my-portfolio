@@ -114,6 +114,18 @@ export const WorkExperience: DataBox[] = [
 
 export const Projects: DataBox[] = [
   {
+    id: "project6",
+    title: "Self-Hosted Home Server & Media Platform",
+    subtitle: "Systems & Network Administration - Personal Project",
+    summary: "2022 - Present",
+    details: [
+      "Run a TrueNAS SCALE server with 45+ TB of ZFS storage, hosting 25+ containerised apps and two virtual machines for 20+ users.",
+      "Act as admin and support contact for all users, diagnosing issues from logs and backing up before each change to a live service.",
+      "Expose services through Cloudflare Tunnels with no inbound ports open; use Tailscale for remote admin.",
+    ],
+    skills: ["TrueNAS SCALE", "ZFS", "Linux", "Docker", "Cloudflare Tunnels", "Tailscale", "VPN"],
+  },
+  {
     id: "project7",
     title: "Tech Support Site",
     subtitle: "Software Developer - To the Point Tech",
@@ -143,16 +155,45 @@ export const Projects: DataBox[] = [
     ],
   },
   {
-    id: "project6",
-    title: "Self-Hosted Home Server & Media Platform",
-    subtitle: "Systems & Network Administration - Personal Project",
-    summary: "2022 - Present",
+    id: "project8",
+    title: "AT Route Performance",
+    subtitle: "Software Developer - Personal Project",
+    summary: "04/2025 - Present",
     details: [
-      "Run a TrueNAS SCALE server with 45+ TB of ZFS storage, hosting 25+ containerised apps and two virtual machines for 20+ users.",
-      "Act as admin and support contact for all users, diagnosing issues from logs and backing up before each change to a live service.",
-      "Expose services through Cloudflare Tunnels with no inbound ports open; use Tailscale for remote admin.",
+      "Measure how far Auckland Transport runs from its published schedule, using AT's GTFS-RT feed.",
+      "Roll daily stop-arrival deviations into per-route summaries behind ranking and per-stop pages.",
+      "Count cancellations separately so a cancelled service cannot flatter a route's on-time rate.",
     ],
-    skills: ["TrueNAS SCALE", "ZFS", "Linux", "Docker", "Cloudflare Tunnels", "Tailscale", "VPN"],
+    link: {
+      url: "https://at.wobkobi.com/",
+      text: "Live site",
+    },
+    skills: ["TypeScript", "Next.js", "MongoDB", "Leaflet", "Auckland Transport API (GTFS-RT)"],
+  },
+  {
+    id: "project9",
+    title: "Discord AI Bot",
+    subtitle: "Software Developer - Personal Project",
+    summary: "04/2024 - Present",
+    details: [
+      "Discord bot that runs on any AI provider (OpenAI, Claude, Gemini or a local model), chosen with one setting.",
+      "Configurable persona built from a person's real chat history, choosing the closest examples for each reply.",
+      "Encrypted per-user memory, LaTeX rendering, image inputs, server emotes and stickers, and slash commands.",
+    ],
+    link: {
+      url: "https://github.com/wobkobi/discord-ai-bot",
+      text: "GitHub Repo",
+    },
+    skills: [
+      "TypeScript",
+      "discord.js",
+      "Vercel AI SDK",
+      "Embeddings",
+      "OpenAI fine-tuning",
+      "AES-256-GCM",
+      "MathJax",
+      "Docker",
+    ],
   },
   {
     id: "project1",
@@ -208,7 +249,7 @@ export const Projects: DataBox[] = [
     subtitle: "Ongoing Side Projects",
     summary: "2021 - current",
     details: [
-      "Built in my own time: VidGrab (a Firefox YouTube downloader), Pic Cabinet (a photo-sorting app), AT Route Performance, ChatGPT and reaction Discord bots, a Discord events-to-iCal bot, and a Google Maps midpoint finder.",
+      "Built in my own time: VidGrab (a Firefox YouTube downloader), Pic Cabinet (a photo-sorting app), a reaction Discord bot, a Discord events-to-iCal bot, and a Google Maps midpoint finder.",
       "The ones on this site are public, so the code and commit history are open to read.",
     ],
     link: [
