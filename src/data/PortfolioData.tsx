@@ -247,10 +247,10 @@ export const Projects: DataBox[] = [
     id: "project3",
     title: "Personal GitHub Projects",
     subtitle: "Ongoing Side Projects",
-    summary: "2021 - current",
+    summary: "2021 - Present",
     details: [
-      "Built in my own time: VidGrab (a Firefox YouTube downloader), Pic Cabinet (a photo-sorting app), a reaction Discord bot, a Discord events-to-iCal bot, and a Google Maps midpoint finder.",
-      "The ones on this site are public, so the code and commit history are open to read.",
+      "Built in my own time alongside the projects above: VidGrab (a Firefox add-on and Windows helper for downloading YouTube videos), Pic Cabinet (a Windows tray app that files photos by date and trip), and ReactionBot (a Discord bot for a group chat).",
+      "Every project on this site is public on GitHub, so the code and commit history are open to read.",
     ],
     link: [
       {
